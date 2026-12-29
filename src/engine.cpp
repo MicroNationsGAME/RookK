@@ -84,14 +84,14 @@ Engine::Engine(std::optional<std::filesystem::path> path) :
       }));
 
     options.add(  //
-      "Threads", Option(1, 1, MaxThreads, [this](const Option& o) {
+      "Threads", Option(3, 1, MaxThreads, [this](const Option& o) {
           if (dirty || threads.num_threads() != usize(o))
               resize_threads();
           return thread_allocation_information_as_string();
       }));
 
     options.add(  //
-      "Hash", Option(16, 1, MaxHashMB, [this](const Option& o) {
+      "Hash", Option(64, 1, MaxHashMB, [this](const Option& o) {
           if (dirty || tt.size() != usize(o))
               set_tt_size(o);
           return std::nullopt;
