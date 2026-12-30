@@ -199,7 +199,7 @@ constexpr Value PawnValue   = 560;
 constexpr Value KnightValue = 2100;
 constexpr Value BishopValue = 2250;
 constexpr Value RookValue   = 2380;
-constexpr Value QueenValue  = 2538;
+constexpr Value QueenValue  = 5000;
 
 
 
